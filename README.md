@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi 👋, I'm Moisun
 
-<!--
-**MOISUNDONALDU/MOISUNDONALDU** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Passionate Computer Science Student from India
 
-Here are some ideas to get you started:
+## 🚀 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 B.Sc. Computer Science Student
+- 🌱 Currently learning C++, Python, HTML & CSS
+- 💡 Interested in Software Development and Problem Solving
+- 📚 Improving my Data Structures & Algorithms skills
+- 🎯 Goal: Become a skilled Software Developer
+- 🤝 Open to collaborating on beginner-friendly projects
+- 📫 Reach me: donaldumoisun@gmail.com
+
+## 🛠️ Languages & Tools
+
+- C
+- C++
+- Python
+- HTML
+- CSS
+- GitHub
+- VS Code
+
+## 📊 GitHub Stats
+
+- 🌟 Always learning something new
+- 🔥 Building projects regularly
+- 💻 Love solving coding challenges
+
+> "Code. Learn. Build. Repeat."
